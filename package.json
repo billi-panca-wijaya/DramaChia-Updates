@@ -1,23 +1,26 @@
 {
-  "name": "dramachia-readme",
-  "version": "1.0.0",
-  "description": "Auto-updating README for DramaChia with animated visuals",
+  "name": "dramachia-updates",
+  "version": "3.0.0",
+  "description": "Auto-updating README for DramaChia (Anime, Movies & TV Series Sub Indo HD) with Dark + Pink animated SVG visuals",
   "main": "scripts/update-readme.js",
   "scripts": {
     "update": "node scripts/update-readme.js",
-    "test": "echo \"No tests specified\" && exit 0"
+    "test": "node --check scripts/update-readme.js"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/bilynatalia/DramaChia-Updates.git"
+    "url": "https://github.com/billi-panca-wijaya/DramaChia-Updates.git"
   },
   "keywords": [
     "dramachia",
-    "drama",
+    "anime",
+    "movies",
+    "tv-series",
+    "sub-indo",
     "readme",
     "auto-update",
     "github-actions"
   ],
-  "author": "DramaChia Team",
+  "author": "DramaChia (@MrBuhuy)",
   "license": "MIT"
 }

@@ -1,87 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg width="800" height="200" viewBox="0 0 800 200" xmlns="http://www.w3.org/2000/svg">
+<svg width="880" height="220" viewBox="0 0 880 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DramaChia Banner">
   <defs>
-    <!-- Animated Gradient -->
-    <linearGradient id="animatedGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#9f1239">
-        <animate attributeName="stop-color" values="#9f1239;#ef4444;#dc2626;#9f1239" dur="3s" repeatCount="indefinite"/>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171625"/>
+      <stop offset="50%" stop-color="#201F31"/>
+      <stop offset="100%" stop-color="#27263B"/>
+    </linearGradient>
+    <linearGradient id="pinkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2E88">
+        <animate attributeName="stop-color" values="#FF2E88;#F43F8E;#F9A8D4;#FF2E88" dur="4s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="50%" style="stop-color:#ef4444">
-        <animate attributeName="stop-color" values="#ef4444;#dc2626;#9f1239;#ef4444" dur="3s" repeatCount="indefinite"/>
+      <stop offset="50%" stop-color="#F43F8E">
+        <animate attributeName="stop-color" values="#F43F8E;#F9A8D4;#FF2E88;#F43F8E" dur="4s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="100%" style="stop-color:#dc2626">
-        <animate attributeName="stop-color" values="#dc2626;#9f1239;#ef4444;#dc2626" dur="3s" repeatCount="indefinite"/>
+      <stop offset="100%" stop-color="#F9A8D4">
+        <animate attributeName="stop-color" values="#F9A8D4;#FF2E88;#F43F8E;#F9A8D4" dur="4s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
-    
-    <!-- Glow Filter -->
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+    <linearGradient id="emblemGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF2E88"/>
+      <stop offset="55%" stop-color="#F43F8E"/>
+      <stop offset="100%" stop-color="#F9A8D4"/>
+    </linearGradient>
+    <radialGradient id="ambientPink" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#FF2E88" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#201F31" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
       <feMerge>
-        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-    
-    <!-- Shimmer Effect -->
-    <linearGradient id="shimmer" x1="-100%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:rgba(255,255,255,0)"/>
-      <stop offset="50%" style="stop-color:rgba(255,255,255,0.3)"/>
-      <stop offset="100%" style="stop-color:rgba(255,255,255,0)"/>
-      <animate attributeName="x1" from="-100%" to="200%" dur="2s" repeatCount="indefinite"/>
-      <animate attributeName="x2" from="0%" to="300%" dur="2s" repeatCount="indefinite"/>
-    </linearGradient>
   </defs>
-  
-  <!-- Background -->
-  <rect width="800" height="200" fill="#0a0a0a" rx="15"/>
-  
-  <!-- Animated particles -->
-  <circle cx="50" cy="50" r="2" fill="#9f1239" opacity="0.6">
-    <animate attributeName="cy" values="50;150;50" dur="4s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.6;0.2;0.6" dur="4s" repeatCount="indefinite"/>
+
+  <rect width="880" height="220" rx="18" fill="url(#bgGrad)"/>
+  <rect width="880" height="220" rx="18" fill="url(#ambientPink)"/>
+  <rect x="2" y="2" width="876" height="216" rx="16" fill="none" stroke="url(#pinkGrad)" stroke-width="2" stroke-opacity="0.65"/>
+
+  <!-- Subtle geometric accent rings -->
+  <circle cx="95" cy="110" r="68" fill="none" stroke="#FF2E88" stroke-width="1" stroke-opacity="0.16"/>
+  <circle cx="785" cy="110" r="68" fill="none" stroke="#F9A8D4" stroke-width="1" stroke-opacity="0.14"/>
+  <circle cx="150" cy="48" r="2.5" fill="#F9A8D4" opacity="0.65">
+    <animate attributeName="opacity" values="0.3;0.9;0.3" dur="3s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="150" cy="180" r="1.5" fill="#ef4444" opacity="0.5">
-    <animate attributeName="cy" values="180;20;180" dur="5s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.5;0.1;0.5" dur="5s" repeatCount="indefinite"/>
+  <circle cx="730" cy="170" r="3" fill="#FF2E88" opacity="0.65">
+    <animate attributeName="opacity" values="0.8;0.2;0.8" dur="2.6s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="650" cy="30" r="2.5" fill="#dc2626" opacity="0.7">
-    <animate attributeName="cy" values="30;170;30" dur="3.5s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.7;0.3;0.7" dur="3.5s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="750" cy="100" r="1.8" fill="#9f1239" opacity="0.4">
-    <animate attributeName="cy" values="100;20;100" dur="4.5s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.4;0.1;0.4" dur="4.5s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="300" cy="150" r="2" fill="#ef4444" opacity="0.5">
-    <animate attributeName="cy" values="150;30;150" dur="3s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="500" cy="20" r="1.5" fill="#dc2626" opacity="0.6">
-    <animate attributeName="cy" values="20;180;20" dur="4s" repeatCount="indefinite"/>
-  </circle>
-  
-  <!-- Main Title with Animation -->
-  <text x="400" y="100" font-family="Arial, sans-serif" font-size="56" font-weight="bold" 
-        text-anchor="middle" fill="url(#animatedGrad)" filter="url(#glow)">
-    DramaChia
-    <animate attributeName="letter-spacing" values="0px;3px;0px" dur="3s" repeatCount="indefinite"/>
-  </text>
-  
-  <!-- Shimmer overlay on text -->
-  <text x="400" y="100" font-family="Arial, sans-serif" font-size="56" font-weight="bold" 
-        text-anchor="middle" fill="url(#shimmer)">
-    DramaChia
-  </text>
-  
-  <!-- Tagline -->
-  <text x="400" y="145" font-family="Arial, sans-serif" font-size="18" 
-        text-anchor="middle" fill="#ffffff" opacity="0.8">
-    Nonton Drama China Pendek &amp; Drakor Subtitle Indonesia
-    <animate attributeName="opacity" values="0.8;1;0.8" dur="2s" repeatCount="indefinite"/>
-  </text>
-  
-  <!-- Decorative line -->
-  <rect x="250" y="165" width="300" height="3" rx="2" fill="url(#animatedGrad)">
-    <animate attributeName="width" values="0;300;300" dur="2s" fill="freeze"/>
+
+  <!-- DramaChia Cat-Ear Play Emblem -->
+  <g transform="translate(228, 60)">
+    <rect x="6" y="18" width="66" height="62" rx="18" fill="#181826" stroke="url(#emblemGrad)" stroke-width="3.6"/>
+    <path d="M18 22L24 6L36 18" fill="#181826" stroke="#FF2E88" stroke-width="3.4" stroke-linejoin="round"/>
+    <path d="M60 22L54 6L42 18" fill="#181826" stroke="#F9A8D4" stroke-width="3.4" stroke-linejoin="round"/>
+    <path d="M31 35L55 49L31 63V35Z" fill="url(#emblemGrad)" filter="url(#glow)"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="328" y="120" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.5" fill="#F8F7FC">Drama<tspan fill="#F43F8E">Chia</tspan></text>
+
+  <!-- Subtitle -->
+  <text x="330" y="152" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0.4" fill="#C9C5D8">Streaming Anime, Movies &amp; TV Series Sub Indo HD</text>
+
+  <!-- Animated Pink Accent Bar -->
+  <rect x="330" y="168" width="220" height="4" rx="2" fill="url(#pinkGrad)">
+    <animate attributeName="width" values="120;340;220" dur="3.2s" fill="freeze"/>
   </rect>
 </svg>
