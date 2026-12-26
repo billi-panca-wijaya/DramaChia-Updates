@@ -1,7 +1,7 @@
 <!--
   DramaChia Auto-Updated Catalog README (Dark + Pink Edition)
   Updated automatically every 6 hours by GitHub Actions
-  Last Update: Sabtu, 26 Desember 2026 pukul 20.05 WIB
+  Last Update: Sabtu, 26 Desember 2026 pukul 20.06 WIB
 -->
 
 <div align="center">
@@ -40,7 +40,7 @@
 <br/><br/>
 
 ![Anime Update](https://img.shields.io/badge/Halaman_Update_Anime-929+-FF2E88?style=flat-square)
-![Movies & TV](https://img.shields.io/badge/Halaman_Movies_%26_TV-1001+-DB2777?style=flat-square)
+![Movies & TV](https://img.shields.io/badge/Halaman_Movies_%26_TV-1000+-DB2777?style=flat-square)
 ![Genre](https://img.shields.io/badge/Genre_Anime-84+-F43F8E?style=flat-square)
 ![Auto Update](https://img.shields.io/badge/Auto_Update-Setiap_6_Jam-201F31?style=flat-square&logo=github-actions&logoColor=F9A8D4)
 
@@ -176,42 +176,7 @@
 
 <table>
   <tr>
-    <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/movies/movie-1003596">
-        <img src="https://ndc.sankavollerei.web.id/img/movie/WTc5MQxpPAxULHYmEzAeAU5CaQJUAnZMAx4LJCcTABdWeRMgAC0HDCJDPkRXBHMTXWMMeAM3Lw.jpg" alt="Avengers: Doomsday" width="120" height="170" />
-        <br/><sub><b>Avengers: Doomsday</b></sub><br/><sub>2026 | 6.6/10</sub>
-      </a>
-    </td>
-    <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/movies/movie-1170608">
-        <img src="https://ndc.sankavollerei.web.id/img/movie/WTc5MQxpPAxULHYmEzAeAU5CaQJUAnZMVG5rMB8PGRJ5Azl9CidIHSpqMUUJUwMpeSwReAM3Lw.jpg" alt="Dune: Part Three" width="120" height="170" />
-        <br/><sub><b>Dune: Part Three</b></sub><br/><sub>2026 | 7.4/10</sub>
-      </a>
-    </td>
-    <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/movies/movie-1579433">
-        <img src="https://ndc.sankavollerei.web.id/img/movie/WTc5MQxpPAxULHYmEzAeAU5CaQJUAnZMWB8WGjgEJBdnfQsdKWd-MyUGHBsPdigrUTMheAM3Lw.jpg" alt="Mission: Cross 2" width="120" height="170" />
-        <br/><sub><b>Mission: Cross 2</b></sub><br/><sub>2026 | 7.5/10</sub>
-      </a>
-    </td>
-    <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/movies/movie-1562642">
-        <img src="https://ndc.sankavollerei.web.id/img/movie/WTc5MQxpPAxULHYmEzAeAU5CaQJUAnZMCANsOSNyITRDfTAuMTR1N1JhDzAMQQg6WgAzeAM3Lw.jpg" alt="Ghost Soldier" width="120" height="170" />
-        <br/><sub><b>Ghost Soldier</b></sub><br/><sub>2026 | 8.1/10</sub>
-      </a>
-    </td>
-    <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/movies/movie-1457866">
-        <img src="https://ndc.sankavollerei.web.id/img/movie/WTc5MQxpPAxULHYmEzAeAU5CaQJUAnZMRDIAbjs0fw9WKTUZKTFyEgtdAAAzXTAaBGM0eAM3Lw.jpg" alt="THE FURTHER MIS-ADVENTU..." width="120" height="170" />
-        <br/><sub><b>THE FURTHER MIS-ADVENTU...</b></sub><br/><sub>2026 | 7.4/10</sub>
-      </a>
-    </td>
-    <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/movies/movie-1145110">
-        <img src="https://ndc.sankavollerei.web.id/img/movie/WTc5MQxpPAxULHYmEzAeAU5CaQJUAnZMWh8dZwQ_DDJ1JgwGKmR0QjQHLD4NVh4iSgNteAM3Lw.jpg" alt="King" width="120" height="170" />
-        <br/><sub><b>King</b></sub><br/><sub>2026 | 6.6/10</sub>
-      </a>
-    </td>
+    <td align="center">Katalog sedang diperbarui — kunjungi <a href="https://www.dramachia.com">https://www.dramachia.com</a></td>
   </tr>
 </table>
 
@@ -235,42 +200,7 @@
 
 <table>
   <tr>
-    <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/movies/tv-337372">
-        <img src="https://ndc.sankavollerei.web.id/img/movie/WTc5MQxpPAxULHYmEzAeAU5CaQJUAnZMV20QGgB_OCRqHGx6JGBGMDlADBwgWX4yShIgeAM3Lw.jpg" alt="Eshref Tek" width="120" height="170" />
-        <br/><sub><b>Eshref Tek</b></sub><br/><sub>2026 | 8.8/10</sub>
-      </a>
-    </td>
-    <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/movies/tv-33238">
-        <img src="https://ndc.sankavollerei.web.id/img/movie/WTc5MQxpPAxULHYmEzAeAU5CaQJUAnZMAg01Oxx2BQpBNhJ9WR0GFBhhAyFYdw0mWgIieAM3Lw.jpg" alt="Running Man" width="120" height="170" />
-        <br/><sub><b>Running Man</b></sub><br/><sub>2010 | 8.1/10</sub>
-      </a>
-    </td>
-    <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/movies/tv-94722">
-        <img src="https://ndc.sankavollerei.web.id/img/movie/WTc5MQxpPAxULHYmEzAeAU5CaQJUAnZMBz4eDCN1Eit6KjskCicBQCMLCCINQxIpBS4peAM3Lw.jpg" alt="Tagesschau" width="120" height="170" />
-        <br/><sub><b>Tagesschau</b></sub><br/><sub>1952 | 6.7/10</sub>
-      </a>
-    </td>
-    <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/movies/tv-11890">
-        <img src="https://ndc.sankavollerei.web.id/img/movie/WTc5MQxpPAxULHYmEzAeAU5CaQJUAnZMQGs3Dg4zAlFBfi8IAhJBRhV6B0AlQi8aXiIUeAM3Lw.jpg" alt="Goede Tijden, Slechte T..." width="120" height="170" />
-        <br/><sub><b>Goede Tijden, Slechte T...</b></sub><br/><sub>1990 | 4.8/10</sub>
-      </a>
-    </td>
-    <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/movies/tv-22980">
-        <img src="https://ndc.sankavollerei.web.id/img/movie/WTc5MQxpPAxULHYmEzAeAU5CaQJUAnZMXzQLElASEAd6OSoEOQBZBFZnH0IJdQBRY2sweAM3Lw.jpg" alt="Watch What Happens Live..." width="120" height="170" />
-        <br/><sub><b>Watch What Happens Live...</b></sub><br/><sub>2009 | 4.9/10</sub>
-      </a>
-    </td>
-    <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/movies/tv-72879">
-        <img src="https://ndc.sankavollerei.web.id/img/movie/WTc5MQxpPAxULHYmEzAeAU5CaQJUAnZMXmwUHwMrMg1kCDomFhhYHlF3IR03eBM3SSkZeAM3Lw.jpg" alt="Tomorrow Is Ours" width="120" height="170" />
-        <br/><sub><b>Tomorrow Is Ours</b></sub><br/><sub>2017 | 6.1/10</sub>
-      </a>
-    </td>
+    <td align="center">Katalog sedang diperbarui — kunjungi <a href="https://www.dramachia.com">https://www.dramachia.com</a></td>
   </tr>
 </table>
 
@@ -382,6 +312,6 @@
 
 <br/>
 
-<sub>Made with love by <a href="https://t.me/MrBuhuy">@MrBuhuy</a> | Terakhir diperbarui: Sabtu, 26 Desember 2026 pukul 20.05 WIB</sub>
+<sub>Made with love by <a href="https://t.me/MrBuhuy">@MrBuhuy</a> | Terakhir diperbarui: Sabtu, 26 Desember 2026 pukul 20.06 WIB</sub>
 
 </div>
