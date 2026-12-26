@@ -1,7 +1,7 @@
 <!--
   DramaChia Auto-Updated Catalog README (Dark + Pink Edition)
   Updated automatically every 6 hours by GitHub Actions
-  Last Update: Sabtu, 26 Desember 2026 pukul 20.06 WIB
+  Last Update: Minggu, 27 Desember 2026 pukul 04.27 WIB
 -->
 
 <div align="center">
@@ -59,6 +59,24 @@
 <table>
   <tr>
     <td align="center" width="145" valign="top">
+      <a href="https://www.dramachia.com/anime/zombie-sagashitemasu">
+        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/Zombie-Sagashitemasu-Episode-12-END-300x169.jpg" alt="#Zombie Sagashitemasu" width="120" height="170" />
+        <br/><sub><b>#Zombie Sagashitemasu</b></sub><br/><sub>Ep 12</sub>
+      </a>
+    </td>
+    <td align="center" width="145" valign="top">
+      <a href="https://www.dramachia.com/anime/black-clover-season-2">
+        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/Black-Clover-Season-2-Episode-13-END-300x169.jpg" alt="Black Clover Season 2" width="120" height="170" />
+        <br/><sub><b>Black Clover Season 2</b></sub><br/><sub>Ep 13</sub>
+      </a>
+    </td>
+    <td align="center" width="145" valign="top">
+      <a href="https://www.dramachia.com/anime/shuiro-no-kamen">
+        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/image-4-8-300x169.jpg" alt="Shuiro no Kamen" width="120" height="170" />
+        <br/><sub><b>Shuiro no Kamen</b></sub><br/><sub>Ep 12</sub>
+      </a>
+    </td>
+    <td align="center" width="145" valign="top">
       <a href="https://www.dramachia.com/anime/tokyo-revengers-s4">
         <img src="https://samehadaku.casa/wp-content/uploads/2026/12/image-2-13-300x169.jpg" alt="Tokyo Revengers S4" width="120" height="170" />
         <br/><sub><b>Tokyo Revengers S4</b></sub><br/><sub>Ep 13</sub>
@@ -74,24 +92,6 @@
       <a href="https://www.dramachia.com/anime/hyouken-no-majutsushi-ga-sekai-wo-suberu-s2">
         <img src="https://samehadaku.casa/wp-content/uploads/2026/12/image-20-300x169.jpg" alt="Hyouken no Majutsushi g..." width="120" height="170" />
         <br/><sub><b>Hyouken no Majutsushi g...</b></sub><br/><sub>Ep 12</sub>
-      </a>
-    </td>
-    <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/anime/tsuihou-sareta-tensei-juukishi-wa-game">
-        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/Tsuihou-sareta-Tensei-Juukishi-wa-Game-Episode-26-END-300x169.jpg" alt="Tsuihou sareta Tensei J..." width="120" height="170" />
-        <br/><sub><b>Tsuihou sareta Tensei J...</b></sub><br/><sub>Ep 26</sub>
-      </a>
-    </td>
-    <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/anime/kikansha-no-mahou-wa-tokubetsu-desu-season-2">
-        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/Kikansha-no-Mahou-wa-Tokubetsu-desu-Season-2-Episode-12-END-300x169.jpg" alt="Kikansha no Mahou wa To..." width="120" height="170" />
-        <br/><sub><b>Kikansha no Mahou wa To...</b></sub><br/><sub>Ep 12</sub>
-      </a>
-    </td>
-    <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/anime/shin-tennis-no-oujisama-u-17-world-cup-kesshou-member-ketteisen">
-        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/Shin-Tennis-no-Oujisama-Kesshou-Member-Ketteisen-Episode-13-END-300x162.jpg" alt="Shin Tennis no Oujisama..." width="120" height="170" />
-        <br/><sub><b>Shin Tennis no Oujisama...</b></sub><br/><sub>Ep 13</sub>
       </a>
     </td>
   </tr>
@@ -312,6 +312,6 @@
 
 <br/>
 
-<sub>Made with love by <a href="https://t.me/MrBuhuy">@MrBuhuy</a> | Terakhir diperbarui: Sabtu, 26 Desember 2026 pukul 20.06 WIB</sub>
+<sub>Made with love by <a href="https://t.me/MrBuhuy">@MrBuhuy</a> | Terakhir diperbarui: Minggu, 27 Desember 2026 pukul 04.27 WIB</sub>
 
 </div>
