@@ -1,7 +1,7 @@
 <!--
   DramaChia Auto-Updated Catalog README (Dark + Pink Edition)
   Updated automatically every 6 hours by GitHub Actions
-  Last Update: Minggu, 27 Desember 2026 pukul 19.45 WIB
+  Last Update: Senin, 28 Desember 2026 pukul 04.55 WIB
 -->
 
 <div align="center">
@@ -59,39 +59,39 @@
 <table>
   <tr>
     <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/anime/mission-yozakura-family-season-2-part-2">
-        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/Mission-Yozakura-Family-Season-2-Part-2-Episode-12-END-300x169.jpg" alt="Mission: Yozakura Famil..." width="120" height="170" />
-        <br/><sub><b>Mission: Yozakura Famil...</b></sub><br/><sub>Ep 12</sub>
+      <a href="https://www.dramachia.com/anime/dragon-ball-super-beerus">
+        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/Dragon-Ball-Super-Beerus-Episode-12-300x168.jpg" alt="Dragon Ball Super: Beerus" width="120" height="170" />
+        <br/><sub><b>Dragon Ball Super: Beerus</b></sub><br/><sub>Ep 12</sub>
       </a>
     </td>
     <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/anime/ao-no-hako-season-2">
-        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/Ao-no-Hako-Season-2-Episode-12-END-300x169.jpg" alt="Ao no Hako Season 2" width="120" height="170" />
-        <br/><sub><b>Ao no Hako Season 2</b></sub><br/><sub>Ep 12</sub>
+      <a href="https://www.dramachia.com/anime/shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku">
+        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/Shinja-Zero-no-Megami-sama-to-Hajimeru-Isekai-Kouryaku-Episode-12-END-300x169.jpg" alt="Shinja Zero no Megami-s..." width="120" height="170" />
+        <br/><sub><b>Shinja Zero no Megami-s...</b></sub><br/><sub>Ep 12</sub>
       </a>
     </td>
     <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/anime/zombie-sagashitemasu">
-        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/Zombie-Sagashitemasu-Episode-12-END-300x169.jpg" alt="#Zombie Sagashitemasu" width="120" height="170" />
-        <br/><sub><b>#Zombie Sagashitemasu</b></sub><br/><sub>Ep 12</sub>
+      <a href="https://www.dramachia.com/anime/spirit-circle">
+        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/sc-7-ok-300x169.jpg" alt="Spirit Circle" width="120" height="170" />
+        <br/><sub><b>Spirit Circle</b></sub><br/><sub>Ep 7</sub>
       </a>
     </td>
     <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/anime/black-clover-season-2">
-        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/Black-Clover-Season-2-Episode-13-END-300x169.jpg" alt="Black Clover Season 2" width="120" height="170" />
-        <br/><sub><b>Black Clover Season 2</b></sub><br/><sub>Ep 13</sub>
+      <a href="https://www.dramachia.com/anime/spirit-circle">
+        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/sc-6ok-copy-300x169.jpg" alt="Spirit Circle" width="120" height="170" />
+        <br/><sub><b>Spirit Circle</b></sub><br/><sub>Ep 6</sub>
       </a>
     </td>
     <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/anime/shuiro-no-kamen">
-        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/image-4-8-300x169.jpg" alt="Shuiro no Kamen" width="120" height="170" />
-        <br/><sub><b>Shuiro no Kamen</b></sub><br/><sub>Ep 12</sub>
+      <a href="https://www.dramachia.com/anime/spirit-circle">
+        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/sc-6-copy-300x169.jpg" alt="Spirit Circle" width="120" height="170" />
+        <br/><sub><b>Spirit Circle</b></sub><br/><sub>Ep 5</sub>
       </a>
     </td>
     <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/anime/tokyo-revengers-s4">
-        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/image-2-13-300x169.jpg" alt="Tokyo Revengers S4" width="120" height="170" />
-        <br/><sub><b>Tokyo Revengers S4</b></sub><br/><sub>Ep 13</sub>
+      <a href="https://www.dramachia.com/anime/spirit-circle">
+        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/sc-4-copy-300x169.jpg" alt="Spirit Circle" width="120" height="170" />
+        <br/><sub><b>Spirit Circle</b></sub><br/><sub>Ep 4</sub>
       </a>
     </td>
   </tr>
@@ -312,6 +312,6 @@
 
 <br/>
 
-<sub>Made with love by <a href="https://t.me/MrBuhuy">@MrBuhuy</a> | Terakhir diperbarui: Minggu, 27 Desember 2026 pukul 19.45 WIB</sub>
+<sub>Made with love by <a href="https://t.me/MrBuhuy">@MrBuhuy</a> | Terakhir diperbarui: Senin, 28 Desember 2026 pukul 04.55 WIB</sub>
 
 </div>
