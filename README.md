@@ -1,7 +1,7 @@
 <!--
   DramaChia Auto-Updated Catalog README (Dark + Pink Edition)
   Updated automatically every 6 hours by GitHub Actions
-  Last Update: Minggu, 27 Desember 2026 pukul 11.39 WIB
+  Last Update: Minggu, 27 Desember 2026 pukul 19.45 WIB
 -->
 
 <div align="center">
@@ -39,7 +39,7 @@
 
 <br/><br/>
 
-![Anime Update](https://img.shields.io/badge/Halaman_Update_Anime-929+-FF2E88?style=flat-square)
+![Anime Update](https://img.shields.io/badge/Halaman_Update_Anime-930+-FF2E88?style=flat-square)
 ![Movies & TV](https://img.shields.io/badge/Halaman_Movies_%26_TV-1000+-DB2777?style=flat-square)
 ![Genre](https://img.shields.io/badge/Genre_Anime-84+-F43F8E?style=flat-square)
 ![Auto Update](https://img.shields.io/badge/Auto_Update-Setiap_6_Jam-201F31?style=flat-square&logo=github-actions&logoColor=F9A8D4)
@@ -58,6 +58,18 @@
 
 <table>
   <tr>
+    <td align="center" width="145" valign="top">
+      <a href="https://www.dramachia.com/anime/mission-yozakura-family-season-2-part-2">
+        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/Mission-Yozakura-Family-Season-2-Part-2-Episode-12-END-300x169.jpg" alt="Mission: Yozakura Famil..." width="120" height="170" />
+        <br/><sub><b>Mission: Yozakura Famil...</b></sub><br/><sub>Ep 12</sub>
+      </a>
+    </td>
+    <td align="center" width="145" valign="top">
+      <a href="https://www.dramachia.com/anime/ao-no-hako-season-2">
+        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/Ao-no-Hako-Season-2-Episode-12-END-300x169.jpg" alt="Ao no Hako Season 2" width="120" height="170" />
+        <br/><sub><b>Ao no Hako Season 2</b></sub><br/><sub>Ep 12</sub>
+      </a>
+    </td>
     <td align="center" width="145" valign="top">
       <a href="https://www.dramachia.com/anime/zombie-sagashitemasu">
         <img src="https://samehadaku.casa/wp-content/uploads/2026/12/Zombie-Sagashitemasu-Episode-12-END-300x169.jpg" alt="#Zombie Sagashitemasu" width="120" height="170" />
@@ -80,18 +92,6 @@
       <a href="https://www.dramachia.com/anime/tokyo-revengers-s4">
         <img src="https://samehadaku.casa/wp-content/uploads/2026/12/image-2-13-300x169.jpg" alt="Tokyo Revengers S4" width="120" height="170" />
         <br/><sub><b>Tokyo Revengers S4</b></sub><br/><sub>Ep 13</sub>
-      </a>
-    </td>
-    <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/anime/hotaru-no-yomeiri">
-        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/Hotaru-no-Yomeiri-Episode-12-END-300x168.jpg" alt="Hotaru no Yomeiri" width="120" height="170" />
-        <br/><sub><b>Hotaru no Yomeiri</b></sub><br/><sub>Ep 12</sub>
-      </a>
-    </td>
-    <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/anime/hyouken-no-majutsushi-ga-sekai-wo-suberu-s2">
-        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/image-20-300x169.jpg" alt="Hyouken no Majutsushi g..." width="120" height="170" />
-        <br/><sub><b>Hyouken no Majutsushi g...</b></sub><br/><sub>Ep 12</sub>
       </a>
     </td>
   </tr>
@@ -312,6 +312,6 @@
 
 <br/>
 
-<sub>Made with love by <a href="https://t.me/MrBuhuy">@MrBuhuy</a> | Terakhir diperbarui: Minggu, 27 Desember 2026 pukul 11.39 WIB</sub>
+<sub>Made with love by <a href="https://t.me/MrBuhuy">@MrBuhuy</a> | Terakhir diperbarui: Minggu, 27 Desember 2026 pukul 19.45 WIB</sub>
 
 </div>
