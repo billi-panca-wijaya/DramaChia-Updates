@@ -1,7 +1,7 @@
 <!--
   DramaChia Auto-Updated Catalog README (Dark + Pink Edition)
   Updated automatically every 6 hours by GitHub Actions
-  Last Update: Senin, 28 Desember 2026 pukul 04.55 WIB
+  Last Update: Senin, 28 Desember 2026 pukul 12.01 WIB
 -->
 
 <div align="center">
@@ -59,6 +59,12 @@
 <table>
   <tr>
     <td align="center" width="145" valign="top">
+      <a href="https://www.dramachia.com/anime/diamond-no-ace-act-ii-season-2">
+        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/image-21-300x169.jpg" alt="Diamond no Ace Act II S..." width="120" height="170" />
+        <br/><sub><b>Diamond no Ace Act II S...</b></sub><br/><sub>Ep 12</sub>
+      </a>
+    </td>
+    <td align="center" width="145" valign="top">
       <a href="https://www.dramachia.com/anime/dragon-ball-super-beerus">
         <img src="https://samehadaku.casa/wp-content/uploads/2026/12/Dragon-Ball-Super-Beerus-Episode-12-300x168.jpg" alt="Dragon Ball Super: Beerus" width="120" height="170" />
         <br/><sub><b>Dragon Ball Super: Beerus</b></sub><br/><sub>Ep 12</sub>
@@ -86,12 +92,6 @@
       <a href="https://www.dramachia.com/anime/spirit-circle">
         <img src="https://samehadaku.casa/wp-content/uploads/2026/12/sc-6-copy-300x169.jpg" alt="Spirit Circle" width="120" height="170" />
         <br/><sub><b>Spirit Circle</b></sub><br/><sub>Ep 5</sub>
-      </a>
-    </td>
-    <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/anime/spirit-circle">
-        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/sc-4-copy-300x169.jpg" alt="Spirit Circle" width="120" height="170" />
-        <br/><sub><b>Spirit Circle</b></sub><br/><sub>Ep 4</sub>
       </a>
     </td>
   </tr>
@@ -312,6 +312,6 @@
 
 <br/>
 
-<sub>Made with love by <a href="https://t.me/MrBuhuy">@MrBuhuy</a> | Terakhir diperbarui: Senin, 28 Desember 2026 pukul 04.55 WIB</sub>
+<sub>Made with love by <a href="https://t.me/MrBuhuy">@MrBuhuy</a> | Terakhir diperbarui: Senin, 28 Desember 2026 pukul 12.01 WIB</sub>
 
 </div>
