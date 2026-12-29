@@ -1,7 +1,7 @@
 <!--
   DramaChia Auto-Updated Catalog README (Dark + Pink Edition)
   Updated automatically every 6 hours by GitHub Actions
-  Last Update: Senin, 28 Desember 2026 pukul 22.44 WIB
+  Last Update: Selasa, 29 Desember 2026 pukul 08.32 WIB
 -->
 
 <div align="center">
@@ -59,6 +59,12 @@
 <table>
   <tr>
     <td align="center" width="145" valign="top">
+      <a href="https://www.dramachia.com/anime/psyren">
+        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/Psyren-Episode-10-END-300x168.jpg" alt="Psyren" width="120" height="170" />
+        <br/><sub><b>Psyren</b></sub><br/><sub>Ep 10</sub>
+      </a>
+    </td>
+    <td align="center" width="145" valign="top">
       <a href="https://www.dramachia.com/anime/diamond-no-ace-act-ii-season-2-cour-2">
         <img src="https://samehadaku.casa/wp-content/uploads/2026/12/image-21-300x169.jpg" alt="Diamond no Ace Act II S..." width="120" height="170" />
         <br/><sub><b>Diamond no Ace Act II S...</b></sub><br/><sub>Ep 12</sub>
@@ -86,12 +92,6 @@
       <a href="https://www.dramachia.com/anime/spirit-circle">
         <img src="https://samehadaku.casa/wp-content/uploads/2026/12/sc-6ok-copy-300x169.jpg" alt="Spirit Circle" width="120" height="170" />
         <br/><sub><b>Spirit Circle</b></sub><br/><sub>Ep 6</sub>
-      </a>
-    </td>
-    <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/anime/spirit-circle">
-        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/sc-6-copy-300x169.jpg" alt="Spirit Circle" width="120" height="170" />
-        <br/><sub><b>Spirit Circle</b></sub><br/><sub>Ep 5</sub>
       </a>
     </td>
   </tr>
@@ -312,6 +312,6 @@
 
 <br/>
 
-<sub>Made with love by <a href="https://t.me/MrBuhuy">@MrBuhuy</a> | Terakhir diperbarui: Senin, 28 Desember 2026 pukul 22.44 WIB</sub>
+<sub>Made with love by <a href="https://t.me/MrBuhuy">@MrBuhuy</a> | Terakhir diperbarui: Selasa, 29 Desember 2026 pukul 08.32 WIB</sub>
 
 </div>
