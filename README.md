@@ -1,7 +1,7 @@
 <!--
   DramaChia Auto-Updated Catalog README (Dark + Pink Edition)
   Updated automatically every 6 hours by GitHub Actions
-  Last Update: Rabu, 30 Desember 2026 pukul 12.15 WIB
+  Last Update: Rabu, 30 Desember 2026 pukul 20.46 WIB
 -->
 
 <div align="center">
@@ -59,6 +59,12 @@
 <table>
   <tr>
     <td align="center" width="145" valign="top">
+      <a href="https://www.dramachia.com/anime/monster-strike-meraxdeath">
+        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/image-2-14-300x169.jpg" alt="Monster Strike: Mera×Death" width="120" height="170" />
+        <br/><sub><b>Monster Strike: Mera×Death</b></sub><br/><sub>Ep 1-2</sub>
+      </a>
+    </td>
+    <td align="center" width="145" valign="top">
       <a href="https://www.dramachia.com/anime/psyren">
         <img src="https://samehadaku.casa/wp-content/uploads/2026/12/Psyren-Episode-10-END-300x168.jpg" alt="Psyren" width="120" height="170" />
         <br/><sub><b>Psyren</b></sub><br/><sub>Ep 10</sub>
@@ -86,12 +92,6 @@
       <a href="https://www.dramachia.com/anime/spirit-circle">
         <img src="https://samehadaku.casa/wp-content/uploads/2026/12/sc-7-ok-300x169.jpg" alt="Spirit Circle" width="120" height="170" />
         <br/><sub><b>Spirit Circle</b></sub><br/><sub>Ep 7</sub>
-      </a>
-    </td>
-    <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/anime/spirit-circle">
-        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/sc-6ok-copy-300x169.jpg" alt="Spirit Circle" width="120" height="170" />
-        <br/><sub><b>Spirit Circle</b></sub><br/><sub>Ep 6</sub>
       </a>
     </td>
   </tr>
@@ -312,6 +312,6 @@
 
 <br/>
 
-<sub>Made with love by <a href="https://t.me/MrBuhuy">@MrBuhuy</a> | Terakhir diperbarui: Rabu, 30 Desember 2026 pukul 12.15 WIB</sub>
+<sub>Made with love by <a href="https://t.me/MrBuhuy">@MrBuhuy</a> | Terakhir diperbarui: Rabu, 30 Desember 2026 pukul 20.46 WIB</sub>
 
 </div>
