@@ -1,7 +1,7 @@
 <!--
   DramaChia Auto-Updated Catalog README (Dark + Pink Edition)
   Updated automatically every 6 hours by GitHub Actions
-  Last Update: Rabu, 30 Desember 2026 pukul 20.46 WIB
+  Last Update: Kamis, 31 Desember 2026 pukul 06.20 WIB
 -->
 
 <div align="center">
@@ -39,7 +39,7 @@
 
 <br/><br/>
 
-![Anime Update](https://img.shields.io/badge/Halaman_Update_Anime-930+-FF2E88?style=flat-square)
+![Anime Update](https://img.shields.io/badge/Halaman_Update_Anime-931+-FF2E88?style=flat-square)
 ![Movies & TV](https://img.shields.io/badge/Halaman_Movies_%26_TV-1000+-DB2777?style=flat-square)
 ![Genre](https://img.shields.io/badge/Genre_Anime-84+-F43F8E?style=flat-square)
 ![Auto Update](https://img.shields.io/badge/Auto_Update-Setiap_6_Jam-201F31?style=flat-square&logo=github-actions&logoColor=F9A8D4)
@@ -58,6 +58,18 @@
 
 <table>
   <tr>
+    <td align="center" width="145" valign="top">
+      <a href="https://www.dramachia.com/anime/majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf">
+        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/Majutsu-wo-Kiwamete-Tabi-ni-Deta-Tensei-Elf-Episode-1-300x170.jpg" alt="Majutsu wo Kiwamete Tab..." width="120" height="170" />
+        <br/><sub><b>Majutsu wo Kiwamete Tab...</b></sub><br/><sub>Ep 1</sub>
+      </a>
+    </td>
+    <td align="center" width="145" valign="top">
+      <a href="https://www.dramachia.com/anime/tantei-wa-mou-shindeiru-s2">
+        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/image-22-300x169.jpg" alt="Tantei wa Mou, Shindeir..." width="120" height="170" />
+        <br/><sub><b>Tantei wa Mou, Shindeir...</b></sub><br/><sub>Ep 13</sub>
+      </a>
+    </td>
     <td align="center" width="145" valign="top">
       <a href="https://www.dramachia.com/anime/monster-strike-meraxdeath">
         <img src="https://samehadaku.casa/wp-content/uploads/2026/12/image-2-14-300x169.jpg" alt="Monster Strike: Mera×Death" width="120" height="170" />
@@ -80,18 +92,6 @@
       <a href="https://www.dramachia.com/anime/dragon-ball-super-beerus">
         <img src="https://samehadaku.casa/wp-content/uploads/2026/12/Dragon-Ball-Super-Beerus-Episode-12-300x168.jpg" alt="Dragon Ball Super: Beerus" width="120" height="170" />
         <br/><sub><b>Dragon Ball Super: Beerus</b></sub><br/><sub>Ep 12</sub>
-      </a>
-    </td>
-    <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/anime/shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku">
-        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/Shinja-Zero-no-Megami-sama-to-Hajimeru-Isekai-Kouryaku-Episode-12-END-300x169.jpg" alt="Shinja Zero no Megami-s..." width="120" height="170" />
-        <br/><sub><b>Shinja Zero no Megami-s...</b></sub><br/><sub>Ep 12</sub>
-      </a>
-    </td>
-    <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/anime/spirit-circle">
-        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/sc-7-ok-300x169.jpg" alt="Spirit Circle" width="120" height="170" />
-        <br/><sub><b>Spirit Circle</b></sub><br/><sub>Ep 7</sub>
       </a>
     </td>
   </tr>
@@ -312,6 +312,6 @@
 
 <br/>
 
-<sub>Made with love by <a href="https://t.me/MrBuhuy">@MrBuhuy</a> | Terakhir diperbarui: Rabu, 30 Desember 2026 pukul 20.46 WIB</sub>
+<sub>Made with love by <a href="https://t.me/MrBuhuy">@MrBuhuy</a> | Terakhir diperbarui: Kamis, 31 Desember 2026 pukul 06.20 WIB</sub>
 
 </div>
