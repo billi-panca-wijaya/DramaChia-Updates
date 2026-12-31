@@ -1,7 +1,7 @@
 <!--
   DramaChia Auto-Updated Catalog README (Dark + Pink Edition)
   Updated automatically every 6 hours by GitHub Actions
-  Last Update: Kamis, 31 Desember 2026 pukul 20.58 WIB
+  Last Update: Jumat, 1 Januari 2027 pukul 06.13 WIB
 -->
 
 <div align="center">
@@ -59,6 +59,12 @@
 <table>
   <tr>
     <td align="center" width="145" valign="top">
+      <a href="https://www.dramachia.com/anime/sudachi-no-maoujou">
+        <img src="https://samehadaku.casa/wp-content/uploads/2027/01/Sudachi-no-Maoujou-Episode-1-300x169.jpg" alt="Sudachi no Maoujou" width="120" height="170" />
+        <br/><sub><b>Sudachi no Maoujou</b></sub><br/><sub>Ep 1</sub>
+      </a>
+    </td>
+    <td align="center" width="145" valign="top">
       <a href="https://www.dramachia.com/anime/majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf">
         <img src="https://samehadaku.casa/wp-content/uploads/2026/12/Majutsu-wo-Kiwamete-Tabi-ni-Deta-Tensei-Elf-Episode-1-300x170.jpg" alt="Majutsu wo Kiwamete Tab..." width="120" height="170" />
         <br/><sub><b>Majutsu wo Kiwamete Tab...</b></sub><br/><sub>Ep 1</sub>
@@ -86,12 +92,6 @@
       <a href="https://www.dramachia.com/anime/diamond-no-ace-act-ii-season-2-cour-2">
         <img src="https://samehadaku.casa/wp-content/uploads/2026/12/image-21-300x169.jpg" alt="Diamond no Ace Act II S..." width="120" height="170" />
         <br/><sub><b>Diamond no Ace Act II S...</b></sub><br/><sub>Ep 12</sub>
-      </a>
-    </td>
-    <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/anime/dragon-ball-super-beerus">
-        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/Dragon-Ball-Super-Beerus-Episode-12-300x168.jpg" alt="Dragon Ball Super: Beerus" width="120" height="170" />
-        <br/><sub><b>Dragon Ball Super: Beerus</b></sub><br/><sub>Ep 12</sub>
       </a>
     </td>
   </tr>
@@ -312,6 +312,6 @@
 
 <br/>
 
-<sub>Made with love by <a href="https://t.me/MrBuhuy">@MrBuhuy</a> | Terakhir diperbarui: Kamis, 31 Desember 2026 pukul 20.58 WIB</sub>
+<sub>Made with love by <a href="https://t.me/MrBuhuy">@MrBuhuy</a> | Terakhir diperbarui: Jumat, 1 Januari 2027 pukul 06.13 WIB</sub>
 
 </div>
