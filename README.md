@@ -1,7 +1,7 @@
 <!--
   DramaChia Auto-Updated Catalog README (Dark + Pink Edition)
   Updated automatically every 6 hours by GitHub Actions
-  Last Update: Jumat, 1 Januari 2027 pukul 21.37 WIB
+  Last Update: Sabtu, 2 Januari 2027 pukul 06.18 WIB
 -->
 
 <div align="center">
@@ -59,6 +59,18 @@
 <table>
   <tr>
     <td align="center" width="145" valign="top">
+      <a href="https://www.dramachia.com/anime/odebu-akujo-ni-tensei-shitara-nazeka-last-boss-oujisama-ni-shuuchaku-sareteimasu">
+        <img src="https://samehadaku.casa/wp-content/uploads/2027/01/Odebu-Akujo-ni-Tensei-shitara-Episode-1-300x168.jpg" alt="Odebu Akujo ni Tensei s..." width="120" height="170" />
+        <br/><sub><b>Odebu Akujo ni Tensei s...</b></sub><br/><sub>Ep 1</sub>
+      </a>
+    </td>
+    <td align="center" width="145" valign="top">
+      <a href="https://www.dramachia.com/anime/zombie-no-afureta-sekai-de-ore-dake-ga-osowarenai">
+        <img src="https://samehadaku.casa/wp-content/uploads/2027/01/Zombie-no-Afureta-Sekai-de-Ore-dake-ga-Osowarenai-Episode-1-300x169.jpg" alt="Zombie no Afureta Sekai..." width="120" height="170" />
+        <br/><sub><b>Zombie no Afureta Sekai...</b></sub><br/><sub>Ep 1</sub>
+      </a>
+    </td>
+    <td align="center" width="145" valign="top">
       <a href="https://www.dramachia.com/anime/sudachi-no-maoujou">
         <img src="https://samehadaku.casa/wp-content/uploads/2027/01/Sudachi-no-Maoujou-Episode-1-300x169.jpg" alt="Sudachi no Maoujou" width="120" height="170" />
         <br/><sub><b>Sudachi no Maoujou</b></sub><br/><sub>Ep 1</sub>
@@ -80,18 +92,6 @@
       <a href="https://www.dramachia.com/anime/monster-strike-meraxdeath">
         <img src="https://samehadaku.casa/wp-content/uploads/2026/12/image-2-14-300x169.jpg" alt="Monster Strike: Mera×Death" width="120" height="170" />
         <br/><sub><b>Monster Strike: Mera×Death</b></sub><br/><sub>Ep 1-2</sub>
-      </a>
-    </td>
-    <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/anime/psyren">
-        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/Psyren-Episode-10-END-300x168.jpg" alt="Psyren" width="120" height="170" />
-        <br/><sub><b>Psyren</b></sub><br/><sub>Ep 10</sub>
-      </a>
-    </td>
-    <td align="center" width="145" valign="top">
-      <a href="https://www.dramachia.com/anime/diamond-no-ace-act-ii-season-2-cour-2">
-        <img src="https://samehadaku.casa/wp-content/uploads/2026/12/image-21-300x169.jpg" alt="Diamond no Ace Act II S..." width="120" height="170" />
-        <br/><sub><b>Diamond no Ace Act II S...</b></sub><br/><sub>Ep 12</sub>
       </a>
     </td>
   </tr>
@@ -312,6 +312,6 @@
 
 <br/>
 
-<sub>Made with love by <a href="https://t.me/MrBuhuy">@MrBuhuy</a> | Terakhir diperbarui: Jumat, 1 Januari 2027 pukul 21.37 WIB</sub>
+<sub>Made with love by <a href="https://t.me/MrBuhuy">@MrBuhuy</a> | Terakhir diperbarui: Sabtu, 2 Januari 2027 pukul 06.18 WIB</sub>
 
 </div>
